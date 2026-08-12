@@ -1,0 +1,36 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Modern JavaScript syntax
+    "target": "ES2022",
+
+    // Recommended for modern Node.js projects
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+
+    // Type safety
+    "strict": true,
+
+    // Playwright / Node types
+    "types": ["node", "@playwright/test"],
+
+    // Convenient interoperability
+    "esModuleInterop": true,
+
+    // Don't generate JS — Playwright handles TS
+    "noEmit": true,
+
+    // Faster compilation
+    "skipLibCheck": true,
+
+    // @ts-ignore
+    "ignoreDeprecations": "6.0",
+    "baseUrl": ".",
+    "paths": {
+      "@fixtures/*": ["fixtures/*"],
+      "@tests/*": ["tests/*"],
+      "@utils/*": ["utils/*"],
+      "@pages/*": ["pages/*"]
+    }
+  }
+}
